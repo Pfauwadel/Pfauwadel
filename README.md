@@ -148,6 +148,18 @@ Toutes ces applications sont en ligne et utilisables gratuitement, sans installa
       <img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white" alt="Next.js">
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fctv-ten.vercel.app"><img src="screenshots/from-code-to-value.png" alt="From Code to Value"></a>
+      <h3><a href="https://fctv-ten.vercel.app">From Code to Value</a></h3>
+      <i>Beyond the V-Cycle</i> : une expérience interactive pour comprendre le passage du cycle en V à la livraison continue. CI/CD, Git et SemVer, Kubernetes, GitOps avec Argo CD, DevSecOps, Platform Engineering, observabilité et métriques DORA, avec des simulations, un calcul d'impact métier, une feuille de route et un mode présentation pour les comités de direction. En français et en anglais, utilisable hors connexion.<br><br>
+      <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite">
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white" alt="PWA">
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ---
