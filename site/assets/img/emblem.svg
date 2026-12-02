@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pavonox">
+  <defs>
+    <radialGradient id="pvx-oc" cx="50%" cy="56%" r="50%">
+      <stop offset="0" stop-color="#0F1647"/>
+      <stop offset=".26" stop-color="#1A2466"/>
+      <stop offset=".46" stop-color="#1E9BC4"/>
+      <stop offset=".64" stop-color="#23A47E"/>
+      <stop offset=".82" stop-color="#C9A45C"/>
+      <stop offset="1" stop-color="#8A5A2F"/>
+    </radialGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <path d="M32 19.5 L25.5 6.5 M32 19.5 L32 3.5 M32 19.5 L38.5 6.5" stroke="#EDE7DA" stroke-width=".9" opacity=".85"/>
+    <path d="M20.5 44 Q14 40 11 31 M19 37 Q14.5 33 13.5 26 M43.5 44 Q50 40 53 31 M45 37 Q49.5 33 50.5 26" stroke="#C9A45C" stroke-width=".7" opacity=".7"/>
+    <path d="M32 53 V62" stroke="#C9A45C" stroke-width="1"/>
+  </g>
+  <ellipse cx="32" cy="36" rx="14.5" ry="17.5" fill="none" stroke="#C9A45C" stroke-width=".8"/>
+  <ellipse cx="32" cy="36" rx="12.6" ry="15.6" fill="url(#pvx-oc)"/>
+  <ellipse cx="32" cy="38.2" rx="4.6" ry="5.8" fill="#0A0F33"/>
+  <g fill="#C9A45C"><circle cx="25.5" cy="6.5" r="1.6"/><circle cx="32" cy="3.5" r="1.8"/><circle cx="38.5" cy="6.5" r="1.6"/></g>
+</svg>

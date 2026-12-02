@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pavonox — Applications web utiles, pour la maison comme pour le métier</title>
+  <meta name="description" content="Pavonox, le paon noir : des applications web utiles, soignées et sans installation, pour la vie quotidienne, le jeu, la création et le métier.">
+  <meta name="theme-color" content="#060809">
+  <link rel="canonical" href="https://pavonox.com/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pavonox.com/">
+  <meta property="og:title" content="Pavonox — le paon noir">
+  <meta property="og:description" content="Des applications web utiles, pour la maison comme pour le métier. Chaque plume, une application.">
+  <meta property="og:image" content="https://pavonox.com/assets/img/og-image.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#applications">Aller aux applications</a>
+
+  <header class="entete" id="entete">
+    <a class="marque" href="#haut" aria-label="Pavonox, retour en haut">
+      <img src="assets/img/emblem.svg" alt="" width="34" height="34">
+      <span class="marque__nom">Pavonox</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#applications">Applications</a>
+      <a href="#approche">Approche</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HÉROS : la roue du paon ============ -->
+    <section class="heros" id="haut" aria-labelledby="heros-titre">
+      <div class="heros__poussiere" data-parallax-scroll="0.5" aria-hidden="true"></div>
+      <div class="heros__roue heros__roue--fond" data-parallax-scroll="0.38" data-parallax-souris="10" aria-hidden="true">
+        <svg id="roue-fond" viewBox="-640 -640 1280 690" preserveAspectRatio="xMidYMax meet"></svg>
+      </div>
+      <div class="heros__roue heros__roue--avant" data-parallax-scroll="0.22" data-parallax-souris="22">
+        <svg id="roue-avant" viewBox="-640 -640 1280 690" preserveAspectRatio="xMidYMax meet" role="group" aria-label="La roue de plumes : chaque plume mène à une application"></svg>
+      </div>
+      <div class="heros__voile" aria-hidden="true"></div>
+
+      <div class="heros__texte" data-parallax-scroll="0.1">
+        <p class="etiquette">pavo · nox — le paon noir</p>
+        <h1 class="heros__titre" id="heros-titre">Pavonox</h1>
+        <p class="heros__accroche">Des applications web utiles,<br> pour la maison comme pour le métier.</p>
+        <p class="heros__indice" id="heros-indice" aria-live="polite">Chaque plume porte une application. Survolez la roue.</p>
+        <a class="bouton" href="#applications">Découvrir les applications</a>
+      </div>
+      <a class="defiler" href="#applications" aria-label="Faire défiler vers les applications"><span></span></a>
+    </section>
+
+    <!-- ============ CHIFFRES ============ -->
+    <section class="chiffres" aria-label="En bref">
+      <ul class="chiffres__liste">
+        <li class="revele"><strong data-compter="15">15</strong><span>applications en ligne</span></li>
+        <li class="revele"><strong data-compter="3">3</strong><span>univers : quotidien, jeu, métier</span></li>
+        <li class="revele"><strong>0</strong><span>installation nécessaire</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ APPLICATIONS ============ -->
+    <section class="applications" id="applications" aria-labelledby="apps-titre">
+      <div class="section-tete revele">
+        <p class="etiquette">Le plumage</p>
+        <h2 id="apps-titre">Une plume, une application</h2>
+        <p class="lead">Toutes sont en ligne, gratuites et utilisables sans installation. La plupart s'installent aussi sur téléphone comme une application native.</p>
+      </div>
+
+      <div class="filtres revele" role="group" aria-label="Filtrer par univers">
+        <button type="button" class="filtre" aria-pressed="true" data-filtre="tout">Toutes <span>15</span></button>
+        <button type="button" class="filtre" aria-pressed="false" data-filtre="quotidien">Vie quotidienne <span>4</span></button>
+        <button type="button" class="filtre" aria-pressed="false" data-filtre="jeux">Jeux &amp; créativité <span>9</span></button>
+        <button type="button" class="filtre" aria-pressed="false" data-filtre="metier">Métier &amp; industrie <span>2</span></button>
+      </div>
+
+      <div class="plumage" id="plumage">
+
+        <!-- Vie quotidienne -->
+        <article class="plume revele" id="app-faitout" data-cat="quotidien">
+          <a class="plume__oeil" href="https://fait-tout.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/fait-tout.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Vie quotidienne</p>
+            <h3 class="plume__titre">Faitout</h3>
+            <p class="plume__desc">Gérez vos recettes, planifiez vos repas et suivez vos objectifs nutritionnels.</p>
+            <ul class="plume__tech"><li>Next.js</li><li>Supabase</li></ul>
+            <a class="plume__lien" href="https://fait-tout.vercel.app" target="_blank" rel="noopener">Ouvrir Faitout<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-anyscan" data-cat="quotidien">
+          <a class="plume__oeil" href="https://anyscan.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/anyscan.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Vie quotidienne</p>
+            <h3 class="plume__titre">AnyScan</h3>
+            <p class="plume__desc">Scannez un ticket ou un justificatif sur votre téléphone et récupérez-le sur n'importe quel appareil avec un simple code. Sans compte, sans mail.</p>
+            <ul class="plume__tech"><li>PWA</li></ul>
+            <a class="plume__lien" href="https://anyscan.vercel.app" target="_blank" rel="noopener">Ouvrir AnyScan<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-routine-enfant" data-cat="quotidien">
+          <a class="plume__oeil" href="https://routine-enfant.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris plume__iris--vide"><span>R</span></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Vie quotidienne</p>
+            <h3 class="plume__titre">Routine Enfant</h3>
+            <p class="plume__desc">Les routines quotidiennes des enfants, avec des histoires, des récompenses et un suivi parental.</p>
+            <ul class="plume__tech"><li>Next.js</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://routine-enfant.vercel.app" target="_blank" rel="noopener">Ouvrir Routine Enfant<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-decibulle" data-cat="quotidien">
+          <a class="plume__oeil" href="https://decibulle.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/decibulle.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Vie quotidienne</p>
+            <h3 class="plume__titre">Décibulle</h3>
+            <p class="plume__desc">Un sonomètre ludique pour aider les enfants à rester calmes : au calme, la bulle fait pousser son arbre ; trop de bruit, elle se dégonfle. Le son est analysé sur le téléphone, rien n'est enregistré.</p>
+            <ul class="plume__tech"><li>JavaScript</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://decibulle.vercel.app" target="_blank" rel="noopener">Ouvrir Décibulle<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <!-- Jeux & créativité -->
+        <article class="plume revele" id="app-my-stable" data-cat="jeux">
+          <a class="plume__oeil" href="https://emma-galop.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/emma-galop.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">My Stable 3D</h3>
+            <p class="plume__desc">Prenez soin de votre cheval de course : boxe, pansage, sellerie, puis balade en carrière, en cross, sur l'hippodrome ou en forêt.</p>
+            <ul class="plume__tech"><li>Vite</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://emma-galop.vercel.app" target="_blank" rel="noopener">Ouvrir My Stable 3D<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-flashback" data-cat="jeux">
+          <a class="plume__oeil" href="https://flashback-memory-kltv.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/flashback-memory-kltv.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">Flashback</h3>
+            <p class="plume__desc">Un jeu de memory monté à partir de vos photos de famille : chaque paire trouvée révèle une question ou une anecdote.</p>
+            <ul class="plume__tech"><li>Next.js</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://flashback-memory-kltv.vercel.app" target="_blank" rel="noopener">Ouvrir Flashback<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-atelier-des-lutins" data-cat="jeux">
+          <a class="plume__oeil" href="https://atelier-des-lutins.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/atelier-des-lutins.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">Atelier des Lutins</h3>
+            <p class="plume__desc">Composez votre troupe de lutins et imprimez les planches à découper : figurines, cartes humeur, plateau et cabanes.</p>
+            <ul class="plume__tech"><li>Vite</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://atelier-des-lutins.vercel.app" target="_blank" rel="noopener">Ouvrir l'Atelier des Lutins<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-loopstation" data-cat="jeux">
+          <a class="plume__oeil" href="https://loopstation-beta.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/loopstation-beta.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">Loopstation</h3>
+            <p class="plume__desc">Une loopstation de beatbox dans le navigateur, inspirée de la RC-505 du GBB : 5 pistes synchronisées, effets en direct, jouable au clavier, au doigt ou avec un pédalier MIDI.</p>
+            <ul class="plume__tech"><li>React</li><li>Vite</li></ul>
+            <a class="plume__lien" href="https://loopstation-beta.vercel.app" target="_blank" rel="noopener">Ouvrir la Loopstation<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-circuit-quest" data-cat="jeux">
+          <a class="plume__oeil" href="https://circuit-quest-lemon.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/circuit-quest.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">Circuit Quest</h3>
+            <p class="plume__desc">Un jeu 2D pour apprentis électriciens : 50 niveaux et un bac à sable pour comprendre pourquoi une installation est protégée. Sans chrono ni score.</p>
+            <ul class="plume__tech"><li>TypeScript</li><li>Vite</li></ul>
+            <a class="plume__lien" href="https://circuit-quest-lemon.vercel.app" target="_blank" rel="noopener">Ouvrir Circuit Quest<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-super-des" data-cat="jeux">
+          <a class="plume__oeil" href="https://super-dice-ruddy.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/super-dice.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">Super Dés</h3>
+            <p class="plume__desc">Un lanceur de dés 3D pour jeux de plateau, du d4 au d20, avec une vraie simulation physique : le résultat est la face qui finit sur le dessus.</p>
+            <ul class="plume__tech"><li>Three.js</li><li>Vite</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://super-dice-ruddy.vercel.app" target="_blank" rel="noopener">Ouvrir Super Dés<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-orbito" data-cat="jeux">
+          <a class="plume__oeil" href="https://orbito-zeta.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/orbito.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">Orbito</h3>
+            <p class="plume__desc">Un jeu éducatif pour apprendre à envoyer des fusées vers la Lune, puis vers les planètes. Mode Simple dès 6 ans, mode Expert avec vitesses et distances.</p>
+            <ul class="plume__tech"><li>React</li><li>Three.js</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://orbito-zeta.vercel.app" target="_blank" rel="noopener">Ouvrir Orbito<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-roue-de-la-fortune" data-cat="jeux">
+          <a class="plume__oeil" href="https://pfauwadel.github.io/FortuneWheel/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/roue-de-la-fortune.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">Roue de la Fortune</h3>
+            <p class="plume__desc">Une roue personnalisable pour animer un stand ou un évènement : lots, probabilités, stocks, thèmes, sons et confettis. Installable, elle fonctionne sans connexion.</p>
+            <ul class="plume__tech"><li>JavaScript</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://pfauwadel.github.io/FortuneWheel/" target="_blank" rel="noopener">Ouvrir la Roue de la Fortune<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-ile-du-crane" data-cat="jeux">
+          <a class="plume__oeil" href="https://pirate-island-delta.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/ile-du-crane.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Jeux &amp; créativité</p>
+            <h3 class="plume__titre">L'Île du Crâne</h3>
+            <p class="plume__desc">Une aventure d'escalade en 3D : mousse du <i>Serpent Noir</i>, gravissez une île en forme de crâne à travers neuf zones, entre pièges, énigmes et combats au sabre.</p>
+            <ul class="plume__tech"><li>TypeScript</li><li>Three.js</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://pirate-island-delta.vercel.app" target="_blank" rel="noopener">Ouvrir L'Île du Crâne<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <!-- Métier & industrie -->
+        <article class="plume revele" id="app-boustro" data-cat="metier">
+          <a class="plume__oeil" href="https://boustro.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/boustro.webp" alt="" width="960" height="390" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Métier &amp; industrie</p>
+            <h3 class="plume__titre">Boustro</h3>
+            <p class="plume__desc">Écrivez un texte dans une parcelle agricole et exportez-le en ISOXML TASKDATA pour terminal ISOBUS, et en shapefiles. Tout est calculé dans le navigateur.</p>
+            <ul class="plume__tech"><li>Next.js</li><li>PWA</li></ul>
+            <a class="plume__lien" href="https://boustro.vercel.app" target="_blank" rel="noopener">Ouvrir Boustro<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+        <article class="plume revele" id="app-manufacture-doree" data-cat="metier">
+          <a class="plume__oeil" href="https://gold-manufacture.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="plume__halo"></span>
+            <span class="plume__iris"><img src="assets/img/apps/gold-manufacture.webp" alt="" width="960" height="600" loading="lazy"></span>
+          </a>
+          <span class="plume__rachis" aria-hidden="true"></span>
+          <div class="plume__corps">
+            <p class="plume__cat">Métier &amp; industrie</p>
+            <h3 class="plume__titre">Manufacture Dorée</h3>
+            <p class="plume__desc">Un guide interactif sur le MES appliqué à la bijouterie de luxe : traçabilité, cadences, calcul du ROI et déploiement.</p>
+            <ul class="plume__tech"><li>Next.js</li></ul>
+            <a class="plume__lien" href="https://gold-manufacture.vercel.app" target="_blank" rel="noopener">Ouvrir Manufacture Dorée<span class="sr"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ APPROCHE ============ -->
+    <section class="approche" id="approche" aria-labelledby="approche-titre">
+      <div class="approche__plume" data-parallax-scroll="-0.12" aria-hidden="true">
+        <svg id="plume-solitaire" viewBox="-120 -760 240 780"></svg>
+      </div>
+      <div class="approche__contenu">
+        <div class="section-tete revele">
+          <p class="etiquette">L'approche</p>
+          <h2 id="approche-titre">La finesse d'une plume,<br><em>la discrétion de la nuit</em></h2>
+          <p class="lead">Le paon déploie sa roue sans bruit. Pavonox suit la même idée : des outils précis, beaux à utiliser, qui ne demandent rien de plus que ce dont ils ont besoin.</p>
+        </div>
+        <ol class="principes">
+          <li class="revele">
+            <span class="principes__num">I</span>
+            <h3>Utile</h3>
+            <p>Chaque application répond à un besoin réel : cuisiner, apprendre, jouer en famille, préparer un chantier ou une parcelle.</p>
+          </li>
+          <li class="revele">
+            <span class="principes__num">II</span>
+            <h3>Léger</h3>
+            <p>Un lien suffit, rien à installer. La plupart des applications s'ajoutent à l'écran d'accueil et fonctionnent comme une app native.</p>
+          </li>
+          <li class="revele">
+            <span class="principes__num">III</span>
+            <h3>Discret</h3>
+            <p>Pas de compte quand il n'en faut pas. Les calculs se font autant que possible dans le navigateur, et ce qui est privé reste sur votre appareil.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-titre">
+      <div class="revele">
+        <img class="contact__embleme" src="assets/img/emblem.svg" alt="" width="56" height="56">
+        <p class="etiquette">Contact</p>
+        <h2 id="contact-titre">Une idée à faire éclore ?</h2>
+        <p class="lead">Une question sur une application, une suggestion, ou un outil qui vous manque : écrivez-moi.</p>
+        <div class="contact__actions">
+          <a class="bouton" href="https://github.com/pfauwadel" target="_blank" rel="noopener">Me suivre sur GitHub<span class="sr"> (nouvel onglet)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="pied__marque">
+      <img src="assets/img/emblem.svg" alt="" width="28" height="28">
+      <span>Pavonox</span>
+    </div>
+    <p>© <span id="annee">2026</span> Pavonox · Le code source des applications est privé.</p>
+    <a href="charte.html">Charte graphique</a>
+  </footer>
+
+  <script src="assets/js/feathers.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
